@@ -1,0 +1,11 @@
+{
+  "appId": "br.com.chamaserv.app",
+  "appName": "ChamaServ",
+  "webDir": "../frontend/dist",
+  "server": {
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

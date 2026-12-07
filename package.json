@@ -1,0 +1,21 @@
+{
+  "name": "chamaserv-mobile",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build:web": "pnpm --prefix ../frontend run build",
+    "sync": "pnpm run build:web && cap sync android",
+    "sync:local": "VITE_API_URL=http://10.0.2.2:8000/api/v1 pnpm run sync",
+    "open": "CAPACITOR_ANDROID_STUDIO_PATH=$HOME/opt/android-studio/bin/studio.sh cap open android",
+    "run:emulador": "pnpm run sync:local && cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.0"
+  }
+}
